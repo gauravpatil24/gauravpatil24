@@ -32,58 +32,63 @@
 
 <h2 align="center">📌 Featured Projects</h2>
 
-<p align="center">A few hands-on projects focused on cloud infrastructure, CI/CD, containers, and GitOps.</p>
+<p align="center">Selected hands-on work and learning projects focused on Azure, Terraform, and DevOps automation.</p>
 
 <table align="center">
   <tr>
     <td width="50%">
-      <h3 align="center">☁️ Azure DevOps &amp; Terraform</h3>
-      <p align="center">Example Azure DevOps pipelines and Terraform definitions for deploying Azure resources.</p>
+      <h3 align="center">📊 Terraform-Based Datadog Monitor Management</h3>
+      <p align="center">Manage and standardize Datadog monitors with reusable Terraform modules, environment-based configurations, alert thresholds, and monitor imports.</p>
       <p align="center">
-        <a href="https://github.com/gauravpatil24/terraformadopipeline">
-          <img src="https://img.shields.io/badge/View_Repository-0078D7?style=for-the-badge&logo=github&logoColor=white" alt="View Terraform pipeline repository" />
+        <a href="https://github.com/gauravpatil24/Terraform-based-Datadog-Monitor-Management">
+          <img src="https://img.shields.io/badge/View_Project-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="View Terraform Datadog monitor management project" />
         </a>
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
         <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+        <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog" />
+        <img src="https://img.shields.io/badge/IaC-0078D4?style=flat-square" alt="Infrastructure as Code" />
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🚀 Voting App: CI/CD &amp; GitOps</h3>
-      <p align="center">Microservices delivery with Azure Pipelines, Docker image publishing, AKS deployment, and Argo CD GitOps.</p>
+      <h3 align="center">☁️ Azure DevOps Platform Projects</h3>
+      <p align="center">A hands-on project collection exploring Azure cloud infrastructure and DevOps workflows, including a microservices-based e-commerce platform.</p>
       <p align="center">
-        <a href="https://github.com/gauravpatil24/voting-app-azure-devops-argocd">
-          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View voting app repository" />
+        <a href="https://github.com/gauravpatil24/Azure-Cloud-and-Devops-Projects">
+          <img src="https://img.shields.io/badge/View_Project-0078D7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="View Azure Cloud and DevOps projects" />
         </a>
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-        <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" />
+        <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+        <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">🏗️ Terraform</h3>
-      <p align="center">A repository for Terraform practice and infrastructure-as-code examples.</p>
+      <h3 align="center">🏗️ Terraform Infrastructure Lab</h3>
+      <p align="center">A practical collection of Terraform examples covering Azure resources, variables, data blocks, provisioners, reusable modules, and multiple-resource deployments.</p>
       <p align="center">
         <a href="https://github.com/gauravpatil24/Terraform">
-          <img src="https://img.shields.io/badge/View_Repository-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="View Terraform repository" />
+          <img src="https://img.shields.io/badge/View_Project-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="View Terraform infrastructure lab" />
         </a>
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Infrastructure_as_Code-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Infrastructure as Code" />
+        <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+        <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">📚 DevOps Projects</h3>
-      <p align="center">A collection of DevOps learning projects, organized from beginner to advanced topics.</p>
+      <h3 align="center">📚 DevOps Projects: Beginner to Advanced</h3>
+      <p align="center">An evolving hands-on learning repository documenting DevOps concepts and practical exercises, with contributions added progressively.</p>
       <p align="center">
         <a href="https://github.com/gauravpatil24/DevOps-Projects-Beginner-To-Advanced">
-          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View DevOps projects repository" />
+          <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore DevOps projects repository" />
         </a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/DevOps-2496ED?style=flat-square" alt="DevOps" />
+        <img src="https://img.shields.io/badge/Hands--On_Learning-2E8B57?style=flat-square" alt="Hands-on learning" />
       </p>
     </td>
   </tr>
