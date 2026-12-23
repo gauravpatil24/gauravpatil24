@@ -103,22 +103,6 @@
 
 ---
 
-<h2 align="center">📈 Contribution Graph</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gauravpatil24&theme=tokyo-night&hide_border=true&area=true" alt="Gaurav's GitHub Activity Graph" />
-</p>
-
----
-
-<h2 align="center">🏆 GitHub Trophies</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gauravpatil24&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies" />
-</p>
-
----
-
 <h2 align="center">📫 Connect With Me</h2>
 
 <p align="center">
